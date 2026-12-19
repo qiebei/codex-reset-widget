@@ -1,9 +1,1 @@
-{
-  "display": "12月12日 12:00",
-  "reset_at_beijing": "2026-12-12 12:00",
-  "announced_at_utc": "2026-12-11T21:00:00Z",
-  "type": "global",
-  "note": "GPT-6.3 Astra 发布 + OpenAI 11 周年，重置于太平洋时间 12月11日 20:00 前落地（北京时间 12月12日 12:00 前）",
-  "source": "https://x.com/thsottiaux/status/2131494304573215049",
-  "updated_at_beijing": "2026-12-12 15:12"
-}
+{"announced_at_utc":"2026-12-19T05:41:43Z","display":"12月20日 08:00","note":"全球重置，Tibo 宣布于太平洋时间 12月19日 16:00 前落地（北京时间 12月20日 08:00 前），Merry GPT-6.3 Astra","reset_at_beijing":"2026-12-20 08:00","source":"https://x.com/thsottiaux/status/2134162240869916889","type":"global","updated_at_beijing":"2026-12-19 15:08"}
